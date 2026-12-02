@@ -152,6 +152,7 @@ MiniMax H3 是 MiniMax 开放权重的音视频生成模型：以文字、图片
 <tr><td width="56"><img src="https://cdn-avatars.huggingface.co/v1/production/uploads/6ad5e8ef64cf8fd69bf5f843/28JY9Lma4ZOqJ8GgMZduD.png" alt="" width="48"></td><td width="240"><a href="https://huggingface.co/taobao-content-ai/MiniMax-H3-PTD-LoRAs">taobao-content-ai/MiniMax-H3-PTD-LoRAs</a></td><td>每一步各用一个 PTD LoRA，让 Ref2VA 4 步或 8 步出片，附 diffusers 代码和 ComfyUI 节点，节点需要 ComfyUI-PTD 和未剪枝的 Ref2VA 模型。</td></tr>
 <tr><td width="56"><img src="https://huggingface.co/avatars/f72b4505394ad4d2258dbba49ade6e85.svg" alt="" width="48"></td><td width="240"><a href="https://huggingface.co/pdmd2026/pdmd_4NFE_lora">pdmd2026/pdmd_4NFE_lora</a></td><td>用投影分布匹配蒸馏出的 4 步 LoRA，rank 128，diffusers 键名格式。</td></tr>
 <tr><td width="56"><img src="https://cdn-avatars.huggingface.co/v1/production/uploads/6a550d1dc84594e3ada10828/BLGmI3tqOxQmO1ti1rxUH.png" alt="" width="48"></td><td width="240"><a href="https://huggingface.co/ChrisColeTech/minimax-h3-turbo-GGUF">ChrisColeTech/minimax-h3-turbo-GGUF</a></td><td>合入 LightX2V Turbo LoRA 的剪枝版 FL2VA 和 Ref2VA GGUF，另附配合 ComfyUI-ClipProj 的 4B 和 8B 文本编码器。</td></tr>
+<tr><td width="56"><img src="https://github.com/Kiteretsu77.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/Kiteretsu77/CodecOPSD">CodecOPSD</a></td><td>用视频编码器剪掉冗余的参考 token，再配一个 on-policy 自蒸馏 LoRA，支持 Ref2VA 和 H3-Image，附 ComfyUI 节点和<a href="https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA">权重</a>。</td></tr>
 </table>
 
 <a id="h3-loras"></a>
