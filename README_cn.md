@@ -635,6 +635,7 @@ MiniMax-H3-Image 是 H3 系列中开放权重的图像模型，一个权重同�
 <table>
 <tr><td width="56"><img src="https://github.com/AI-KSK.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/AI-KSK/minimax-h3-image-prompts">minimax-h3-image-prompts</a></td><td>可复用的技能，用来写生成和编辑提示词，最多 16 张参考图。</td></tr>
 <tr><td width="56"><img src="https://github.com/BeatAPI.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/BeatAPI/awesome-minimax-h3-image-prompts">awesome-minimax-h3-image-prompts</a></td><td>63 个注明出处的 H3-Image 案例，附结果图和编辑参考图；只有 5 个附了完整提示词。</td></tr>
+<tr><td width="56"><img src="https://github.com/chaojieY26.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/chaojieY26/awesome-h3-image-prompts">awesome-h3-image-prompts</a></td><td>46 条实测的 H3-Image 提示词，分九类，从长文字、角色设定图到多参考图编辑，每条都附完整提示词、结果图和输入参考图。</td></tr>
 </table>
 
 <a id="img-benchmarks"></a>
