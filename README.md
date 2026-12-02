@@ -635,6 +635,7 @@ MiniMax-H3-Image is the open-weight image model of the H3 family, with text-to-i
 <table>
 <tr><td width="56"><img src="https://github.com/AI-KSK.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/AI-KSK/minimax-h3-image-prompts">minimax-h3-image-prompts</a></td><td>Reusable skill for writing generation and editing prompts with up to 16 references.</td></tr>
 <tr><td width="56"><img src="https://github.com/BeatAPI.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/BeatAPI/awesome-minimax-h3-image-prompts">awesome-minimax-h3-image-prompts</a></td><td>63 source-linked H3-Image examples with result images and editing references; only 5 include the prompt itself.</td></tr>
+<tr><td width="56"><img src="https://github.com/chaojieY26.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/chaojieY26/awesome-h3-image-prompts">awesome-h3-image-prompts</a></td><td>46 tested H3-Image prompts in nine categories, from long text and character sheets to multi-reference edits, each with its full prompt, result image and input references.</td></tr>
 </table>
 
 <a id="img-benchmarks"></a>
