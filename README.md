@@ -89,6 +89,8 @@ MiniMax H3 is MiniMax's open-weight model for video with native stereo audio: it
 <tr><td width="56"><img src="https://cdn-avatars.huggingface.co/v1/production/uploads/68a41bb168b64003eab9cfa4/Gq5_H6FGLr1k3hSsshdfa.jpeg" alt="" width="48"></td><td width="240"><a href="https://huggingface.co/jfar-z/MiniMax-H3-FL2VA-Ref2VA-Hybrid-NVFP4">jfar-z/MiniMax-H3-FL2VA-Ref2VA-Hybrid-NVFP4</a></td><td>NVFP4 builds of the smhfacct FL2VA and Ref2VA hybrid in four block ranges, 11.67 GiB each, for Blackwell GPUs.</td></tr>
 <tr><td width="56"><img src="https://huggingface.co/avatars/cac9874103e7c159dc5eb6ec977f3ceb.svg" alt="" width="48"></td><td width="240"><a href="https://huggingface.co/lilcheaty/MiniMax-H3-NVFP4">lilcheaty/MiniMax-H3-NVFP4</a></td><td>Pruned NVFP4 FL2VA and Ref2VA at 11.67 GiB each, plus full and mixed Ref2VA builds, for Blackwell GPUs.</td></tr>
 <tr><td width="56"><img src="https://huggingface.co/avatars/42b9a338c1a323b57ce3b506de76f8ae.svg" alt="" width="48"></td><td width="240"><a href="https://huggingface.co/DeepBeepMeep/MiniMax-H3">DeepBeepMeep/MiniMax-H3</a></td><td>Weights WanGP downloads for the H3 family: FL2VA, Ref2VA, FastH3 Omni, HyperFlow Flash, Fun ControlNet and H3-Image, in BF16 and INT8.</td></tr>
+<tr><td width="56"><img src="https://cdn-avatars.huggingface.co/v1/production/uploads/600c3a3beeb59d1c4ad29d32/TWni_Ry32LJQ7x8tygxjz.png" alt="" width="48"></td><td width="240"><a href="https://huggingface.co/sfumato-ai/MiniMax-H3-NVFP4">sfumato-ai/MiniMax-H3-NVFP4</a></td><td>Calibrated Blackwell NVFP4 builds of FL2VA, Ref2VA and H3-Image for Tela.</td></tr>
+<tr><td width="56"><img src="https://cdn-avatars.huggingface.co/v1/production/uploads/600c3a3beeb59d1c4ad29d32/TWni_Ry32LJQ7x8tygxjz.png" alt="" width="48"></td><td width="240"><a href="https://huggingface.co/sfumato-ai/MiniMax-H3-INT4">sfumato-ai/MiniMax-H3-INT4</a></td><td>Calibrated INT4 builds of FL2VA, Ref2VA, H3-Image and the Qwen3-VL text encoder for Tela on RTX 30/40/50 GPUs.</td></tr>
 </table>
 
 <a id="h3-components"></a><a id="components"></a><a id="components-vae"></a><a id="tae"></a><a id="imagevae"></a><a id="refpatch"></a><a id="funcontrol"></a><a id="text-encoder"></a>
@@ -203,6 +205,7 @@ MiniMax H3 is MiniMax's open-weight model for video with native stereo audio: it
 <tr><td width="56"><img src="https://github.com/1CatAI.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/1CatAI/1Cat-vLLM">1Cat-vLLM</a></td><td>vLLM fork for V100 with native H3 audio-video generation.</td></tr>
 <tr><td width="56"><img src="https://github.com/gufo-org.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/gufo-org/gufo">gufo</a></td><td>Inference engine for AMD Strix Halo that runs H3 video with sound.</td></tr>
 <tr><td width="56"><img src="https://github.com/localai-org.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/localai-org/vllm.cpp">vllm.cpp</a></td><td>Python-free C++ engine that serves H3 from Q4_K_M GGUF through <code>/v1/videos</code>, measured at 34.6 s per step on one Jetson Thor.</td></tr>
+<tr><td width="56"><img src="https://github.com/sfumato-ai.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/sfumato-ai/tela">Tela</a></td><td>Zero-Python C++20/CUDA inference engine for FL2VA, Ref2VA, pi-H3 and Viggle Remake with native Blackwell NVFP4, calibrated INT4 and an HTTP server.</td></tr>
 </table>
 
 <a id="h3-apps"></a>
@@ -570,6 +573,7 @@ MiniMax-H3-Image is the open-weight image model of the H3 family, with text-to-i
 <tr><td width="56"><img src="https://github.com/animede.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/animede/minimax-h3-image-server">minimax-h3-image-server</a></td><td>Server with a browser UI for generation and reference edits; about 21 GB of VRAM by default, down to 8 GB with W4A8 and weight streaming.</td></tr>
 <tr><td width="56"><img src="https://github.com/devin-lai.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/devin-lai/MiniMax-H3-Image-Accel">MiniMax-H3-Image-Accel</a></td><td>SGLang tuned for L20 and RTX 5090, BF16 by default with optional FP8 for lower latency.</td></tr>
 <tr><td width="56"><img src="https://github.com/Neywa-Labs.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/Neywa-Labs/mlx-vlm">mlx-vlm</a></td><td>MLX text-to-image and image editing for H3-Image on Apple silicon, with BF16, 8-bit and 4-bit checkpoints.</td></tr>
+<tr><td width="56"><img src="https://github.com/sfumato-ai.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/sfumato-ai/tela">Tela</a></td><td>Zero-Python C++20/CUDA engine supporting H3-Image text-to-image and editing with native Blackwell NVFP4 and calibrated INT4 checkpoints.</td></tr>
 </table>
 
 <a id="img-apps"></a>
