@@ -89,6 +89,8 @@ MiniMax H3 是 MiniMax 开放权重的音视频生成模型：以文字、图片
 <tr><td width="56"><img src="https://cdn-avatars.huggingface.co/v1/production/uploads/68a41bb168b64003eab9cfa4/Gq5_H6FGLr1k3hSsshdfa.jpeg" alt="" width="48"></td><td width="240"><a href="https://huggingface.co/jfar-z/MiniMax-H3-FL2VA-Ref2VA-Hybrid-NVFP4">jfar-z/MiniMax-H3-FL2VA-Ref2VA-Hybrid-NVFP4</a></td><td>smhfacct 的 FL2VA 与 Ref2VA 混合方案的 NVFP4 版本，四种层段组合，每个 11.67 GiB，面向 Blackwell 显卡。</td></tr>
 <tr><td width="56"><img src="https://huggingface.co/avatars/cac9874103e7c159dc5eb6ec977f3ceb.svg" alt="" width="48"></td><td width="240"><a href="https://huggingface.co/lilcheaty/MiniMax-H3-NVFP4">lilcheaty/MiniMax-H3-NVFP4</a></td><td>剪枝版 FL2VA 和 Ref2VA 的 NVFP4 版本，各 11.67 GiB，另有完整和混合精度的 Ref2VA 版本，面向 Blackwell 显卡。</td></tr>
 <tr><td width="56"><img src="https://huggingface.co/avatars/42b9a338c1a323b57ce3b506de76f8ae.svg" alt="" width="48"></td><td width="240"><a href="https://huggingface.co/DeepBeepMeep/MiniMax-H3">DeepBeepMeep/MiniMax-H3</a></td><td>WanGP 使用的 H3 系列权重：FL2VA、Ref2VA、FastH3 Omni、HyperFlow Flash、Fun ControlNet 和 H3-Image，有 BF16 和 INT8 版本。</td></tr>
+<tr><td width="56"><img src="https://cdn-avatars.huggingface.co/v1/production/uploads/600c3a3beeb59d1c4ad29d32/TWni_Ry32LJQ7x8tygxjz.png" alt="" width="48"></td><td width="240"><a href="https://huggingface.co/sfumato-ai/MiniMax-H3-NVFP4">sfumato-ai/MiniMax-H3-NVFP4</a></td><td>面向 Tela 的 Blackwell 校准 NVFP4 权重，涵盖 FL2VA、Ref2VA 和 H3-Image。</td></tr>
+<tr><td width="56"><img src="https://cdn-avatars.huggingface.co/v1/production/uploads/600c3a3beeb59d1c4ad29d32/TWni_Ry32LJQ7x8tygxjz.png" alt="" width="48"></td><td width="240"><a href="https://huggingface.co/sfumato-ai/MiniMax-H3-INT4">sfumato-ai/MiniMax-H3-INT4</a></td><td>面向 Tela 的校准 INT4 权重，包含 FL2VA、Ref2VA、H3-Image 及 Qwen3-VL 文本编码器，适用于 RTX 30/40/50 显卡。</td></tr>
 </table>
 
 <a id="h3-components"></a>
@@ -203,6 +205,7 @@ MiniMax H3 是 MiniMax 开放权重的音视频生成模型：以文字、图片
 <tr><td width="56"><img src="https://github.com/1CatAI.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/1CatAI/1Cat-vLLM">1Cat-vLLM</a></td><td>面向 V100 的 vLLM 分支，原生支持 H3 音视频生成。</td></tr>
 <tr><td width="56"><img src="https://github.com/gufo-org.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/gufo-org/gufo">gufo</a></td><td>面向 AMD Strix Halo 的推理引擎，可运行 H3 有声视频。</td></tr>
 <tr><td width="56"><img src="https://github.com/localai-org.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/localai-org/vllm.cpp">vllm.cpp</a></td><td>不依赖 Python 的 C++ 推理引擎，用 Q4_K_M GGUF 通过 <code>/v1/videos</code> 提供 H3 服务，在一台 Jetson Thor 上实测每步 34.6 秒。</td></tr>
+<tr><td width="56"><img src="https://github.com/sfumato-ai.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/sfumato-ai/tela">Tela</a></td><td>不依赖 Python 的 C++20/CUDA 推理引擎，支持 FL2VA、Ref2VA、pi-H3 和 Viggle Remake，提供 Blackwell 原生 NVFP4、校准 INT4 以及 HTTP 服务。</td></tr>
 </table>
 
 <a id="h3-apps"></a>
@@ -570,6 +573,7 @@ MiniMax-H3-Image 是 H3 系列中开放权重的图像模型，一个权重同�
 <tr><td width="56"><img src="https://github.com/animede.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/animede/minimax-h3-image-server">minimax-h3-image-server</a></td><td>带网页界面的服务端，可生成和参考图编辑；默认约需 21 GB 显存，用 W4A8 加权重流式加载可降到 8 GB。</td></tr>
 <tr><td width="56"><img src="https://github.com/devin-lai.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/devin-lai/MiniMax-H3-Image-Accel">MiniMax-H3-Image-Accel</a></td><td>针对 L20 和 RTX 5090 调优的 SGLang，默认 BF16，可选 FP8 降低延迟。</td></tr>
 <tr><td width="56"><img src="https://github.com/Neywa-Labs.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/Neywa-Labs/mlx-vlm">mlx-vlm</a></td><td>在苹果芯片上用 MLX 跑 H3-Image 文生图和图像编辑，支持 BF16、8 bit 和 4 bit 权重。</td></tr>
+<tr><td width="56"><img src="https://github.com/sfumato-ai.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/sfumato-ai/tela">Tela</a></td><td>不依赖 Python 的 C++20/CUDA 引擎，支持 H3-Image 文生图与图像编辑，提供 Blackwell 原生 NVFP4 和校准 INT4 权重。</td></tr>
 </table>
 
 <a id="img-apps"></a>
