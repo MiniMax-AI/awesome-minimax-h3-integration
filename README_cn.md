@@ -495,6 +495,7 @@ MiniMax H3 是 MiniMax 开放权重的音视频生成模型：以文字、图片
 <tr><td width="56"><img src="https://github.com/matsuo-koya.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/matsuo-koya/minimax-h3-notes">minimax-h3-notes</a></td><td>单机运行笔记。</td></tr>
 <tr><td width="56"><img src="https://github.com/IvenKooLab.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/IvenKooLab/minimax-h3-turing">minimax-h3-turing</a></td><td>22 GB Turing 显卡的实战手册，用 W4A8 加 Turbo。</td></tr>
 <tr><td width="56"><img src="https://github.com/FlowForgeLabAi.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/FlowForgeLabAi/-h3-8gb-traps">-h3-8gb-traps</a></td><td>8 GB 笔记本的实测方案，每个坑都附复现。</td></tr>
+<tr><td width="56"><img src="https://github.com/yanbangqing-beep.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/yanbangqing-beep/h3-3090-bench">h3-3090-bench</a></td><td>单卡 24 GB 3090 跑 H3 的耗时与显存实测：每个数字都对应一次运行，失败的也留着。</td></tr>
 </table>
 
 ## MiniMax-H3-Image
