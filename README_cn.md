@@ -626,6 +626,7 @@ MiniMax-H3-Image 是 H3 系列中开放权重的图像模型，一个权重同�
 <table>
 <tr><td width="56"><img src="https://github.com/shootthesound.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/shootthesound/Fizgig">Fizgig</a></td><td>LoRA 和微调工作室，v9.6 起支持 H3-Image。</td></tr>
 <tr><td width="56"><img src="https://github.com/ostris.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/ostris/ai-toolkit">ai-toolkit</a></td><td>有图形界面和命令行的训练工具，数据集带控制图时可训练 H3-Image 的编辑能力。</td></tr>
+<tr><td width="56"><img src="https://github.com/verl-project.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/verl-project/verl-omni/tree/main/examples/diffusionnft_trainer/minimax_h3_image">verl-omni</a></td><td>面向 MiniMax-H3-Image（6 步 PDD 文生图与图像编辑）的强化学习后训练方案，支持 DiffusionNFT LoRA 与密集文本 OCR 多奖励训练，适配 NVIDIA GPU、AMD ROCm 和昇腾 NPU。</td></tr>
 </table>
 
 <a id="img-prompting"></a>
