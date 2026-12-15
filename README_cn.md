@@ -233,6 +233,7 @@ MiniMax H3 是 MiniMax 开放权重的音视频生成模型：以文字、图片
 <tr><td width="56"><img src="https://github.com/siyuan-liu31.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/siyuan-liu31/minimax-h3-video-studio">MiniMax H3 Video Studio</a></td><td>基于 ComfyUI 的自托管工作室和命令行工具，支持 H3 文生、图生、参考生和视频生视频，以及分段拼接的长视频。</td></tr>
 <tr><td width="56"><img src="https://github.com/RachelForster.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/RachelForster/Shinsekai">Shinsekai</a></td><td>AI 角色扮演游戏制作工具，可通过本地 ComfyUI 用 H3 图生视频把角色立绘做成动态立绘。</td></tr>
 <tr><td width="56"><img src="https://github.com/jnMetaCode.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/jnMetaCode/openshorts">OpenShorts</a></td><td>本地优先的短视频流水线，AI 短剧模式可通过 stable-diffusion.cpp 在本机用 H3 生成片段，也可走云端。</td></tr>
+<tr><td width="56"><img src="https://github.com/Mithoslol.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/Mithoslol/Filmworkbench">Filmworkbench</a></td><td>由智能体规划分镜、检查镜头并剪辑成片，通过本地 ComfyUI 调用 MiniMax H3 生成带对白的多场景短片。</td></tr>
 </table>
 
 <a id="h3-api"></a>
