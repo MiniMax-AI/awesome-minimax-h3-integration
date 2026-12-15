@@ -322,6 +322,7 @@ MiniMax H3 是 MiniMax 开放权重的音视频生成模型：以文字、图片
 <tr><td width="56"><img src="https://github.com/blendi-remade.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/blendi-remade/unreel">UNREEL</a></td><td>AI 流媒体应用，大模型写剧集，再由 fal 上的 H3 Max Turbo 逐个镜头生成画面。</td></tr>
 <tr><td width="56"><img src="https://github.com/ilkerzg.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/ilkerzg/storycast">StoryCast</a></td><td>输入主题生成故事视频，镜头和对口型的台词由 fal 上的 H3 Max 生成。</td></tr>
 <tr><td width="56"><img src="https://github.com/eren23.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/eren23/openflipbook">OpenFlipbook</a></td><td>每页都是 AI 插画的翻页书，可选的页面动画由 fal 上的 H3 Max 或 H3 Max Turbo 生成。</td></tr>
+<tr><td width="56"><img src="https://github.com/SheeAI.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/SheeAI/minimax-h3-api-examples">vgenv API Examples</a></td><td>通过独立服务商 vgenv API 查询 MiniMax H3 生成费用并创建视频的 Python、Node.js 和 curl 示例。</td></tr>
 </table>
 
 <a id="h3-comfyui"></a>
