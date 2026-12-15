@@ -626,6 +626,7 @@ MiniMax-H3-Image is the open-weight image model of the H3 family, with text-to-i
 <table>
 <tr><td width="56"><img src="https://github.com/shootthesound.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/shootthesound/Fizgig">Fizgig</a></td><td>LoRA and fine-tune studio with H3-Image support since v9.6.</td></tr>
 <tr><td width="56"><img src="https://github.com/ostris.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/ostris/ai-toolkit">ai-toolkit</a></td><td>GUI and CLI trainer; trains H3-Image editing when the dataset has control images.</td></tr>
+<tr><td width="56"><img src="https://github.com/verl-project.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/verl-project/verl-omni/tree/main/examples/diffusionnft_trainer/minimax_h3_image">verl-omni</a></td><td>RL post-training for MiniMax-H3-Image (6-step PDD text-to-image &amp; editing) with DiffusionNFT LoRA and dense-text OCR rewards across NVIDIA GPU, AMD ROCm, and Ascend NPU.</td></tr>
 </table>
 
 <a id="img-prompting"></a>
