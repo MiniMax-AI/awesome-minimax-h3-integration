@@ -233,6 +233,7 @@ MiniMax H3 is MiniMax's open-weight model for video with native stereo audio: it
 <tr><td width="56"><img src="https://github.com/siyuan-liu31.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/siyuan-liu31/minimax-h3-video-studio">MiniMax H3 Video Studio</a></td><td>Self-hosted studio and CLI on ComfyUI for H3 text, image, reference and video-to-video, and segment-by-segment long videos.</td></tr>
 <tr><td width="56"><img src="https://github.com/RachelForster.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/RachelForster/Shinsekai">Shinsekai</a></td><td>AI RPG maker that can animate character sprites with H3 image-to-video on local ComfyUI.</td></tr>
 <tr><td width="56"><img src="https://github.com/jnMetaCode.png?size=96" alt="" width="48"></td><td width="240"><a href="https://github.com/jnMetaCode/openshorts">OpenShorts</a></td><td>Local-first short-video pipeline whose AI drama mode generates clips with H3 on your machine through stable-diffusion.cpp, or in the cloud.</td></tr>
+<tr><td width="56"><img src="https://github.com/CreativeValue.png?size=96" alt="" width="48"></td><td width="240"><a href="https://genplenty.com/ai-video-generator">GenPlenty</a></td><td>Browser-based video studio with MiniMax H3 and a credit estimate before generation.</td></tr>
 </table>
 
 <a id="h3-api"></a>
